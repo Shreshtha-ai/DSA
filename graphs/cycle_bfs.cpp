@@ -9,7 +9,6 @@ bool detect(int src, vector<int> adj[],int vis[]){
         int node = q.front().first;
         int parent = q.front().second;
         q.pop();
-
         for(auto adjnode: adj[node]){
             if(!vis[adjnode]){
                 vis[adjnode] = 1;
