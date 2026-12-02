@@ -17,13 +17,13 @@ Node* deleteNode(Node* root, int key){
     if(root == NULL){
         return NULL;
     }
-    if(root->val == key){
+    if(root->data == key){
         return helper(root);
     }
     Node* temp = root;
     while(root!=NULL){
-        if(root->val>key){
-            if(root->left!=NULL && root->left->val == key){
+        if(root->data>key){
+            if(root->left!=NULL && root->left->data == key){
                 root->left = helper(root->left);
                 break;
             }
@@ -32,7 +32,7 @@ Node* deleteNode(Node* root, int key){
             }
         }
         else{
-            if(root->right!=NULL && root->right->val == key){
+            if(root->right!=NULL && root->right->data == key){
                 root->right = helper(root->right);
                 break;
             }

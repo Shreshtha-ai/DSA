@@ -1,4 +1,4 @@
-#include<bots/stdc++.h>
+#include<bits/stdc++.h>
 using namespace std;
 
 struct Node{
@@ -19,7 +19,7 @@ void inorder(Node* root ,vector<int>& values){
         return;
     }
     inorder(root->left,values);
-    values.push_back(root->val);
+    values.push_back(root->data);
     inorder(root->right,values);
 }
 
