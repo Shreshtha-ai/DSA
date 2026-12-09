@@ -19,8 +19,8 @@ Node* build(vector<int> &postorder, int &i, int min_bound){
     int val = postorder[i];
     Node* root = new Node(val);
     i++;
-    root->left = build(postorder, i, min_bound);
     root->right = build(postorder, i, val);
+    root->left = build(postorder, i, min_bound);
     return root;
 }
 Node* bstfromPostorder(vector<int> postorder){
