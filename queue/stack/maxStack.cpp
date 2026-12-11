@@ -15,6 +15,7 @@ class MaxStack{
         if(s.top() == maxStack.top()){
             maxStack.pop();
         }
+        s.pop();
     }
     int top(){
         return s.top();
